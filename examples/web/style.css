@@ -1,0 +1,24 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101113; color: #e8e9ed; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 2rem 1rem; }
+main { width: min(100%, 760px); margin: auto; }
+header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #34363c; padding-bottom: 1rem; }
+header a { color: #e8e9ed; font-size: .9rem; }
+header .brand { color: #ff7900; font-size: 1.35rem; font-weight: 750; text-decoration: none; letter-spacing: .04em; }
+h1 { margin: 1.5rem 0 .4rem; font-size: clamp(1.7rem, 5vw, 2.2rem); }
+.intro, small { color: #b6b9c3; }
+.toolbar { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.25rem 0 .75rem; }
+button, textarea { font: inherit; }
+button { padding: .55rem .9rem; border: 1px solid #484b53; border-radius: .4rem; background: #26282e; color: inherit; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+#messages { min-height: 240px; max-height: 55vh; overflow-y: auto; background: #191b20; border: 1px solid #34363c; padding: 1rem; border-radius: .5rem; }
+.message { padding: .65rem .85rem; margin: .55rem 0; border-radius: .4rem; background: #282b32; white-space: pre-wrap; overflow-wrap: anywhere; }
+.message.user { margin-left: 12%; background: #36302a; }
+.message strong { display: block; color: #ffb15e; font-size: .8rem; margin-bottom: .3rem; }
+.message a { display: block; color: #a9ccff; font-size: .85rem; }
+#status { color: #b6b9c3; min-height: 1.5em; font-size: .9rem; }
+form { display: grid; gap: .5rem; margin-bottom: 1rem; }
+label { font-size: .9rem; }
+textarea { width: 100%; background: #191b20; color: inherit; padding: .75rem; border-radius: .4rem; border: 1px solid #484b53; resize: vertical; }
+#send { justify-self: end; background: #ff7900; color: #151515; font-weight: 650; border-color: #ff7900; }
+:focus-visible { outline: 2px solid #ffb15e; outline-offset: 3px; }
