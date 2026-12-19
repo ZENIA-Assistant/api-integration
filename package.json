@@ -1,0 +1,17 @@
+{
+  "name": "zenia-api-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZENIA AI chatbot and RAG API: server-side REST, native conversations and human handoff integration examples",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/e2e.test.mjs",
+    "check": "node --env-file=.env examples/check.mjs",
+    "demo": "node --env-file=.env examples/web/server.mjs",
+    "realtime": "node --env-file=.env examples/realtime/chat.mjs"
+  },
+  "repository": { "type": "git", "url": "https://github.com/ZENIA-ASSISTANT/api-integration.git" },
+  "homepage": "https://buildbot.ro/en/docs/api-access",
+  "keywords": ["zenia", "ai-chatbot", "ai-agents", "rag", "rest-api", "socket-io", "human-handoff", "customer-support"]
+}
