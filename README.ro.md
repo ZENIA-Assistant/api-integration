@@ -6,7 +6,12 @@ Acest repository demonstrează cum poți conecta o interfață de chat personali
 
 [Platforma ZENIA](https://buildbot.ro/) · [Documentație API](https://buildbot.ro/docs/api-access) · [Agenți AI](https://buildbot.ro/ai-agents) · [Advanced RAG și identitatea afacerii](https://buildbot.ro/docs/advanced-rag-business-identity) · [English](README.md)
 
-![ZENIA AI Platform](assets/git_repo.png)
+## Exemplu de integrare API
+
+Interfață de chat AI personalizată, integrată prin API-ul REST ZENIA,
+care utilizează baza de cunoștințe indexată a platformei PROVEN.
+
+![Exemplu de integrare API ZENIA](assets/git_repo_ro.png)
 
 ## Ce este ZENIA?
 

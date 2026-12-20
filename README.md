@@ -8,7 +8,7 @@ Integrate **ZENIA** into your website, SaaS application, CRM, customer support p
 
 A custom AI chat interface powered by the ZENIA REST API,
 using PROVEN's indexed business knowledge.
-![ZENIA AI Platform](assets/git_repo.png)
+![ZENIA AI Platform](assets/git_repo_en.png)
 
 ## What is ZENIA?
 
