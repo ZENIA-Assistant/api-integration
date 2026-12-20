@@ -4,6 +4,10 @@ Integrate **ZENIA** into your website, SaaS application, CRM, customer support p
 
 [ZENIA website](https://buildbot.ro/en) · [API documentation](https://buildbot.ro/en/docs/api-access) · [AI agents](https://buildbot.ro/en/ai-agents) · [Advanced RAG and Business Identity](https://buildbot.ro/en/docs/advanced-rag-business-identity) · [Română](README.ro.md)
 
+## Live Integration Example
+
+A custom AI chat interface powered by the ZENIA REST API,
+using PROVEN's indexed business knowledge.
 ![ZENIA AI Platform](assets/git_repo.png)
 
 ## What is ZENIA?
