@@ -4,6 +4,8 @@ Exemple de integrare a platformei **ZENIA — chatbot AI, agenți AI și Advance
 
 [ZENIA](https://buildbot.ro/) · [Documentația API în română](https://buildbot.ro/docs/api-access) · [Documentația completă a exemplelor în engleză](README.md)
 
+![ZENIA AI Platform](assets/git_repo.png)
+
 ## Pornire rapidă
 
 Ai nevoie de Node.js 22+, un plan ZENIA cu API Access, un domeniu indexat în workspace și o cheie creată în Account → API Access.

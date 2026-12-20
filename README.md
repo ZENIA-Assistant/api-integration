@@ -4,6 +4,8 @@ Integrate **ZENIA** into your website, SaaS application, CRM, customer support p
 
 [ZENIA website](https://buildbot.ro/en) · [API documentation](https://buildbot.ro/en/docs/api-access) · [AI agents](https://buildbot.ro/en/ai-agents) · [Advanced RAG and Business Identity](https://buildbot.ro/en/docs/advanced-rag-business-identity) · [Română](README.ro.md)
 
+![ZENIA AI Platform](assets/git_repo.png)
+
 ## What is ZENIA?
 
 ZENIA is an AI chatbot and AI agent platform for customer support, sales and business knowledge access. Its Advanced Retrieval-Augmented Generation (RAG) uses indexed website content and available knowledge sources to provide context-aware answers. ZENIA also supports human-in-the-loop workflows: an operator can take over a conversation and return control to the AI when appropriate.
