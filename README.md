@@ -132,8 +132,13 @@ if (first.status === 'completed') {
   console.log(first.message.reply);
   console.log(first.message.citations);
 
-  const followUp = await chat.send('Can you tell me more about those services?');
-  if (followUp.status === 'completed') console.log(followUp.message.reply);
+  const followUp = await chat.send(
+    'Can you tell me more about those services?'
+  );
+
+  if (followUp.status === 'completed') {
+    console.log(followUp.message.reply);
+  }
 }
 ```
 
@@ -196,6 +201,7 @@ request = urllib.request.Request(
     "https://buildbot.ro/api/v1/",
     headers={"Authorization": "Bearer " + os.environ["ZENIA_API_KEY"]}
 )
+
 with urllib.request.urlopen(request, timeout=30) as response:
     print("API authenticated:", json.load(response)["ok"])
 ```
@@ -253,5 +259,3 @@ Live tests require your own eligible workspace and private credentials. An offli
 - [ZENIA plans and pricing](https://buildbot.ro/en/pricing)
 
 This repository contains independently runnable client examples for integration with the hosted ZENIA platform.
-#   a p i - i n t e g r a t i o n  
- 
